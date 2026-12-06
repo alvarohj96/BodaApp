@@ -55,7 +55,6 @@ export const INVITADOS: Invitado[] = [
   { id: '58', nombre: 'Teresa',    apellidos: '',       tieneAcompanante: false  },
   { id: '59', nombre: 'Afrodisio', apellidos: '',       tieneAcompanante: true,  nombreAcompanante: 'Maite' },
   { id: '60', nombre: 'Carolina',  apellidos: '',       tieneAcompanante: true,  nombreAcompanante: 'Paco' },
-  { id: '61', nombre: 'Aria',      apellidos: '',       tieneAcompanante: true,  nombreAcompanante: 'Carla' },
   { id: '62', nombre: 'Julian',    apellidos: 'grande', tieneAcompanante: true,  nombreAcompanante: 'Elena' },
   { id: '63', nombre: 'Juan',      apellidos: 'M.',     tieneAcompanante: true,  nombreAcompanante: 'Yolanda' },
   { id: '64', nombre: 'Angelita',  apellidos: '',       tieneAcompanante: true,  nombreAcompanante: 'Jose' },

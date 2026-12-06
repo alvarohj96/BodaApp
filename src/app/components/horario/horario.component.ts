@@ -19,9 +19,9 @@ interface EventoHorario {
 export class HorarioComponent {
 
   eventos: EventoHorario[] = [
-    { hora: '13:00 h', nombre: 'Llegada', icono: '🚗', highlight: false, desc: '' },
-    { hora: '13:30 h', nombre: 'Ceremonia', icono: '💍', highlight: true, desc: '' },
-    { hora: '14:30 h', nombre: 'Cóctel', icono: '🥂', highlight: false, desc: '' },
+    { hora: '12:45 h', nombre: 'Llegada', icono: '🚗', highlight: false, desc: '' },
+    { hora: '13:00 h', nombre: 'Ceremonia', icono: '💍', highlight: true, desc: '' },
+    { hora: '14:00 h', nombre: 'Cóctel', icono: '🥂', highlight: false, desc: '' },
     { hora: '16:30 h', nombre: 'Comida', icono: '🍽️', highlight: false, desc: '' },
     { hora: '18:30 h', nombre: 'Fiesta', icono: '🎶', highlight: false, desc: '' },
     { hora: '23:30 h', nombre: 'Fin', icono: '🌙', highlight: false, desc: '' },

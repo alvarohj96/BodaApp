@@ -1,8 +1,8 @@
 // ── Paleta ─────────────────────────────────────────────
-$oliva: #87963f;
-$oliva-claro: #9bab52;
-$oliva-oscuro: #66742c;
-$oliva-sombra: #4f5b21;
+$verde: #6b917b;
+$verde-claro: #82a692;
+$verde-oscuro: #55745f;
+$verde-sombra: #425a4a;
 
 $oro-claro: #f6e08c;
 $oro: #e0b246;
@@ -69,8 +69,8 @@ $oro-oscuro: #8f6614;
   inset: 0;
   z-index: 0;
   border-radius: 3px;
-  background: $oliva-oscuro;
-  box-shadow: 0 24px 48px rgba(60, 70, 20, 0.35), 0 4px 10px rgba(60, 70, 20, 0.25);
+  background: $verde-oscuro;
+  box-shadow: 0 24px 48px rgba(25, 50, 38, 0.35), 0 4px 10px rgba(25, 50, 38, 0.25);
 }
 
 // Pliegues frontales (triángulos laterales + inferior)
@@ -85,7 +85,7 @@ $oro-oscuro: #8f6614;
   left: 0;
   width: 52%;
   clip-path: polygon(0 0, 100% 50%, 0 100%);
-  background: linear-gradient(100deg, $oliva-oscuro 0%, $oliva 100%);
+  background: linear-gradient(100deg, $verde-oscuro 0%, $verde 100%);
 }
 
 .pliegue-der {
@@ -94,7 +94,7 @@ $oro-oscuro: #8f6614;
   right: 0;
   width: 52%;
   clip-path: polygon(100% 0, 0 50%, 100% 100%);
-  background: linear-gradient(260deg, $oliva-oscuro 0%, $oliva-claro 100%);
+  background: linear-gradient(260deg, $verde-oscuro 0%, $verde-claro 100%);
 }
 
 .pliegue-inf {
@@ -103,7 +103,7 @@ $oro-oscuro: #8f6614;
   bottom: 0;
   height: 60%;
   clip-path: polygon(0 100%, 50% 0, 100% 100%);
-  background: linear-gradient(0deg, $oliva-claro 0%, $oliva 100%);
+  background: linear-gradient(0deg, $verde-claro 0%, $verde 100%);
 }
 
 // Solapa superior: el wrapper rota y lleva la sombra; el hijo recorta el triángulo
@@ -115,14 +115,14 @@ $oro-oscuro: #8f6614;
   height: 58%;
   z-index: 5;
   transform-origin: top center;
-  filter: drop-shadow(0 6px 5px rgba(40, 50, 10, 0.35));
+  filter: drop-shadow(0 6px 5px rgba(20, 40, 28, 0.35));
 }
 
 .solapa {
   width: 100%;
   height: 100%;
   clip-path: polygon(0 0, 100% 0, 50% 100%);
-  background: linear-gradient(170deg, $oliva-claro 0%, $oliva 60%, $oliva-oscuro 100%);
+  background: linear-gradient(170deg, $verde-claro 0%, $verde 60%, $verde-oscuro 100%);
 }
 
 // ── Carta ──────────────────────────────────────────────
@@ -139,7 +139,7 @@ $oro-oscuro: #8f6614;
   gap: 0.5em;
   padding-top: 7%;
   text-align: center;
-  color: $oliva-oscuro;
+  color: $verde-oscuro;
   background: linear-gradient(180deg, #fffdf7, #f3eedf);
   border-radius: 3px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
@@ -265,7 +265,7 @@ $oro-oscuro: #8f6614;
   font-size: 0.8rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: $oliva-oscuro;
+  color: $verde-oscuro;
   opacity: 0.8;
   transition: opacity 0.4s;
 }
@@ -322,7 +322,7 @@ $oro-oscuro: #8f6614;
   100% {
     transform: rotateX(180deg);
     z-index: 1;
-    filter: drop-shadow(0 -4px 4px rgba(40, 50, 10, 0.2)) brightness(0.82);
+    filter: drop-shadow(0 -4px 4px rgba(20, 40, 28, 0.2)) brightness(0.82);
   }
 }
 
