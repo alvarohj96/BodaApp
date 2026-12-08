@@ -1,10 +1,11 @@
-$verde-oscuro: #2e3a1a;
-$verde-medio:  #627830;
-$verde-claro:  #a8ba8c;
-$verde-fondo:  #dde5d0;
+$verde-oscuro: #243a2d;
+$verde-medio:  #6b917b;
+$verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
+$verde-claro:  #a3bfae;
+$verde-fondo:  #dce8e0;
 $crema:        #f5f2ea;
 $crema-oscura: #f0ece0;
-$texto:        #2e3a1a;
+$texto:        #243a2d;
 $texto-muted:  #5a5a4a;
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -60,7 +61,7 @@ $texto-muted:  #5a5a4a;
 
 .section-label {
   font-size: 10px; font-weight: 700; letter-spacing: 0.35em;
-  text-transform: uppercase; color: $verde-medio;
+  text-transform: uppercase; color: $verde-texto;
   display: flex; align-items: center; gap: 12px; margin: 0 0 20px;
 
   &::after {
@@ -85,15 +86,15 @@ $texto-muted:  #5a5a4a;
 .alojamiento-card {
   background: $crema;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   overflow: hidden;
   transition: border-color 0.2s;
 
-  &:hover { border-color: rgba(90, 110, 50, 0.35); }
+  &:hover { border-color: rgba(74, 102, 86, 0.35); }
 
   &.destacado {
-    background: #eef3e5;
-    border-color: rgba(90, 110, 50, 0.3);
+    background: #edf4ef;
+    border-color: rgba(74, 102, 86, 0.3);
   }
 }
 
@@ -123,11 +124,11 @@ $texto-muted:  #5a5a4a;
 .card-icon {
   width: 52px; height: 52px;
   border-radius: 50%;
-  background: #e4ecda;
+  background: #e1ece5;
   display: flex; align-items: center; justify-content: center;
   font-size: 24px;
 
-  .destacado & { background: #d4e4c0; }
+  .destacado & { background: #cfe2d6; }
 }
 
 .card-info { flex: 1; }
@@ -140,7 +141,7 @@ $texto-muted:  #5a5a4a;
 .card-tipo {
   font-size: 10px; font-weight: 700;
   letter-spacing: 0.2em; text-transform: uppercase;
-  color: $verde-medio;
+  color: $verde-texto;
 }
 
 .card-distancia {
@@ -184,7 +185,7 @@ $texto-muted:  #5a5a4a;
   cursor: pointer; border: none;
   transition: background 0.2s;
 
-  &:hover { background: #3d4f24; }
+  &:hover { background: #33503f; }
 
   svg { width: 14px; height: 14px; flex-shrink: 0; }
 }

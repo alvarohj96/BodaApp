@@ -1,13 +1,14 @@
 // ── Variables (las mismas que hero y faq) ──────────────
-$verde-oscuro: #2e3a1a;
-$verde-medio: #627830;
-$verde-claro: #a8ba8c;
-$verde-fondo: #dde5d0; // ← el tono que hayas elegido
+$verde-oscuro: #243a2d;
+$verde-medio: #6b917b;
+$verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
+$verde-claro: #a3bfae;
+$verde-fondo: #dce8e0; 
 $crema: #f5f2ea;
 $crema-oscura: #f0ece0;
-$texto: #2e3a1a;
+$texto: #243a2d;
 $texto-muted: #5a5a4a;
-$oro: #a8ba8c;
+$oro: #a3bfae;
 
 // ── Reset ──────────────────────────────────────────────
 * {
@@ -84,7 +85,7 @@ $oro: #a8ba8c;
   font-weight: 700;
   letter-spacing: 0.35em;
   text-transform: uppercase;
-  color: $verde-medio;
+  color: $verde-texto;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -103,7 +104,7 @@ $oro: #a8ba8c;
 .form-card {
   background: $crema;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   padding: 40px;
 
   @media (max-width: 480px) {
@@ -122,7 +123,7 @@ $oro: #a8ba8c;
   font-weight: 700;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: $verde-medio;
+  color: $verde-texto;
   margin-bottom: 10px;
 }
 
@@ -132,7 +133,7 @@ $oro: #a8ba8c;
   width: 100%;
   padding: 14px 16px;
   background: #fff;
-  border: 0.5px solid rgba(90, 110, 50, 0.25);
+  border: 0.5px solid rgba(74, 102, 86, 0.25);
   border-radius: 10px;
   font-family: 'Lato', sans-serif;
   font-size: 15px;
@@ -146,7 +147,7 @@ $oro: #a8ba8c;
   }
 
   &:focus {
-    border-color: #7a9045;
+    border-color: #5e8570;
   }
 
   &.error {
@@ -196,8 +197,8 @@ $oro: #a8ba8c;
   }
 
   input:checked+.asistencia-label {
-    border-color: $verde-medio;
-    background: #eef3e5;
+    border-color: $verde-texto;
+    background: #edf4ef;
   }
 }
 
@@ -208,7 +209,7 @@ $oro: #a8ba8c;
   gap: 8px;
   padding: 18px 12px;
   border-radius: 12px;
-  border: 0.5px solid rgba(90, 110, 50, 0.2);
+  border: 0.5px solid rgba(74, 102, 86, 0.2);
   background: #fff;
   cursor: pointer;
   text-align: center;
@@ -229,7 +230,7 @@ $oro: #a8ba8c;
   font-size: 16px;
 
   &.icon-si {
-    background: #e8f0da;
+    background: #e5f0e9;
   }
 
   &.icon-no {
@@ -268,11 +269,11 @@ $oro: #a8ba8c;
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 0.5px solid rgba(90, 110, 50, 0.3);
+  border: 0.5px solid rgba(74, 102, 86, 0.3);
   background: #fff;
   cursor: pointer;
   font-size: 18px;
-  color: $verde-medio;
+  color: $verde-texto;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -281,7 +282,7 @@ $oro: #a8ba8c;
   line-height: 1;
 
   &:hover {
-    background: #eef3e5;
+    background: #edf4ef;
   }
 
   &:disabled {
@@ -317,7 +318,7 @@ $oro: #a8ba8c;
   display: inline-block;
   padding: 7px 14px;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.22);
+  border: 0.5px solid rgba(74, 102, 86, 0.22);
   background: #fff;
   font-size: 12px;
   font-weight: 400;
@@ -349,7 +350,7 @@ $oro: #a8ba8c;
     content: '';
     flex: 1;
     height: 0.5px;
-    background: rgba(90, 110, 50, 0.2);
+    background: rgba(74, 102, 86, 0.2);
   }
 
   .diamond-mini {
@@ -377,7 +378,7 @@ $oro: #a8ba8c;
   transition: background 0.3s, transform 0.1s;
 
   &:hover {
-    background: #3d4f24;
+    background: #33503f;
   }
 
   &:active {
@@ -397,7 +398,7 @@ $oro: #a8ba8c;
   padding: 56px 32px;
   background: $crema;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   animation: fadeUp 0.6s ease both;
 }
 
@@ -405,7 +406,7 @@ $oro: #a8ba8c;
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: #eef3e5;
+  background: #edf4ef;
   border: 0.5px solid $verde-claro;
   margin: 0 auto 24px;
   display: flex;
@@ -432,7 +433,7 @@ $oro: #a8ba8c;
 
   em {
     font-style: italic;
-    color: $verde-medio;
+    color: $verde-texto;
   }
 }
 
@@ -538,7 +539,7 @@ $oro: #a8ba8c;
 
 .pax-divider {
   height: 0.5px;
-  background: rgba(90, 110, 50, 0.15);
+  background: rgba(74, 102, 86, 0.15);
   margin: 4px 0;
 }
 
@@ -552,7 +553,7 @@ $oro: #a8ba8c;
   align-items: center;
   justify-content: space-between;
   padding: 14px 16px;
-  background: #eef3e5;
+  background: #edf4ef;
   border: 0.5px solid $verde-medio;
   border-radius: 10px;
 
@@ -583,7 +584,7 @@ $oro: #a8ba8c;
   top: calc(100% + 4px);
   left: 0; right: 0;
   background: #fff;
-  border: 0.5px solid rgba(90, 110, 50, 0.3);
+  border: 0.5px solid rgba(74, 102, 86, 0.3);
   border-radius: 10px;
   overflow: hidden;
   z-index: 100;
@@ -598,10 +599,10 @@ $oro: #a8ba8c;
   padding: 12px 16px;
   cursor: pointer;
   transition: background 0.15s;
-  border-bottom: 0.5px solid rgba(90, 110, 50, 0.08);
+  border-bottom: 0.5px solid rgba(74, 102, 86, 0.08);
 
   &:last-child { border-bottom: none; }
-  &:hover { background: #f2f6ea; }
+  &:hover { background: #f1f7f3; }
 
   .sug-nombre {
     font-size: 14px;
@@ -640,9 +641,9 @@ $oro: #a8ba8c;
   align-items: center;
   gap: 14px;
   padding: 16px 20px;
-  background: #eef3e5;
+  background: #edf4ef;
   border-radius: 12px;
-  border: 0.5px solid rgba(90, 110, 50, 0.2);
+  border: 0.5px solid rgba(74, 102, 86, 0.2);
   margin-bottom: 28px;
 }
 
@@ -684,7 +685,7 @@ $oro: #a8ba8c;
   .acomp-divider-line {
     flex: 1;
     height: 0.5px;
-    background: rgba(90, 110, 50, 0.2);
+    background: rgba(74, 102, 86, 0.2);
   }
 
   .acomp-divider-label {
@@ -692,7 +693,7 @@ $oro: #a8ba8c;
     font-weight: 700;
     letter-spacing: 0.3em;
     text-transform: uppercase;
-    color: $verde-medio;
+    color: $verde-texto;
   }
 }
 
@@ -733,7 +734,7 @@ $oro: #a8ba8c;
 .toggle-thumb {
   position: absolute;
   inset: 0;
-  background: rgba(90, 110, 50, 0.2);
+  background: rgba(74, 102, 86, 0.2);
   border-radius: 22px;
   transition: background 0.2s;
 

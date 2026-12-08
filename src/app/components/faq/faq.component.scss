@@ -1,11 +1,12 @@
 // ── Variables (mismas que lugar, rsvp y hero) ──────────
-$verde-oscuro:  #2e3a1a;
-$verde-medio:   #627830;
-$verde-claro:   #a8ba8c;
-$verde-fondo:   #dde5d0;
+$verde-oscuro:  #243a2d;
+$verde-medio:   #6b917b;
+$verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
+$verde-claro:   #a3bfae;
+$verde-fondo:   #dce8e0;
 $crema:         #f5f2ea;
 $crema-oscura:  #f0ece0;
-$texto:         #2e3a1a;
+$texto:         #243a2d;
 $texto-muted:   #5a5a4a;
 
 // ── Página ─────────────────────────────────────────────
@@ -76,7 +77,7 @@ $texto-muted:   #5a5a4a;
   font-weight: 700;
   letter-spacing: 0.35em;
   text-transform: uppercase;
-  color: $verde-medio;
+  color: $verde-texto;
   margin: 0 0 32px;
   display: flex;
   align-items: center;
@@ -107,7 +108,7 @@ $texto-muted:   #5a5a4a;
   user-select: none;
   gap: 20px;
 
-  &:hover .q-text { color: $verde-medio; }
+  &:hover .q-text { color: $verde-texto; }
 
   .q-left {
     display: flex;
@@ -120,7 +121,7 @@ $texto-muted:   #5a5a4a;
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 13px;
-    color: $verde-medio;
+    color: $verde-texto;
     opacity: 0.8;
     min-width: 22px;
     padding-top: 1px;
@@ -186,7 +187,7 @@ $texto-muted:   #5a5a4a;
     font-family: 'Playfair Display', serif;
     font-style: italic;
     font-size: 13px;
-    color: $verde-medio;
+    color: $verde-texto;
     min-width: 22px;
     padding-top: 2px;
   }

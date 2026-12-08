@@ -1,10 +1,11 @@
-$verde-oscuro:  #2e3a1a;
-$verde-medio:   #627830;
-$verde-claro:   #a8ba8c;
-$verde-fondo:   #dde5d0;
+$verde-oscuro:  #243a2d;
+$verde-medio:   #6b917b;
+$verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
+$verde-claro:   #a3bfae;
+$verde-fondo:   #dce8e0;
 $crema:         #f5f2ea;
 $crema-oscura:  #f0ece0;
-$texto:         #2e3a1a;
+$texto:         #243a2d;
 $texto-muted:   #5a5a4a;
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -61,7 +62,7 @@ $texto-muted:   #5a5a4a;
 // ── Section label (igual que FAQ y RSVP) ───────────────
 .section-label {
   font-size: 10px; font-weight: 700; letter-spacing: 0.35em;
-  text-transform: uppercase; color: $verde-medio;
+  text-transform: uppercase; color: $verde-texto;
   display: flex; align-items: center; gap: 12px; margin: 0 0 28px;
 
   &::after {
@@ -74,7 +75,7 @@ $texto-muted:   #5a5a4a;
 .venue-card {
   background: $crema;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   overflow: hidden;
 }
 
@@ -156,20 +157,20 @@ $texto-muted:   #5a5a4a;
 
 .btn-primary {
   background: $verde-oscuro; color: $crema-oscura;
-  &:hover { background: #3d4f24; }
+  &:hover { background: #33503f; }
 }
 
 .btn-secondary {
   background: transparent; color: $verde-oscuro;
-  border: 0.5px solid rgba(90, 110, 50, 0.35);
-  &:hover { background: rgba(90, 110, 50, 0.08); }
+  border: 0.5px solid rgba(74, 102, 86, 0.35);
+  &:hover { background: rgba(74, 102, 86, 0.08); }
 }
 
 // ── Mapa iframe ────────────────────────────────────────
 .mapa-wrap {
   border-radius: 16px;
   overflow: hidden;
-  border: 0.5px solid rgba(90, 110, 50, 0.2);
+  border: 0.5px solid rgba(74, 102, 86, 0.2);
   background: $crema;
 
   iframe { display: block; }
@@ -179,7 +180,7 @@ $texto-muted:   #5a5a4a;
 .parking-card {
   background: $crema;
   border-radius: 20px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   padding: 28px 32px;
   display: flex;
   gap: 20px;
@@ -196,7 +197,7 @@ $texto-muted:   #5a5a4a;
   font-size: 32px;
   flex-shrink: 0;
   width: 56px; height: 56px;
-  background: #eef3e5;
+  background: #edf4ef;
   border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
 }
@@ -231,7 +232,7 @@ $texto-muted:   #5a5a4a;
 .info-card {
   background: $crema;
   border-radius: 14px;
-  border: 0.5px solid rgba(90, 110, 50, 0.15);
+  border: 0.5px solid rgba(74, 102, 86, 0.15);
   padding: 20px;
   display: flex;
   gap: 14px;
@@ -247,7 +248,7 @@ $texto-muted:   #5a5a4a;
 .info-titulo {
   font-size: 11px; font-weight: 700;
   letter-spacing: 0.18em; text-transform: uppercase;
-  color: $verde-medio; margin: 0 0 6px;
+  color: $verde-texto; margin: 0 0 6px;
 }
 
 .info-texto {

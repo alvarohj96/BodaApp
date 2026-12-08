@@ -5,9 +5,9 @@
 }
 
 // ── Variables ──────────────────────────────────────────
-$verde-oscuro: #2e3a1a;
-$verde-medio: #627830;
-$verde-claro: #a8ba8c;
+$verde-oscuro: #243a2d;
+$verde-medio: #6b917b;
+$verde-claro: #a3bfae;
 $crema-oscura: #f0ece0;
 
 // A partir de este ancho el menú pasa a hamburguesa (con 5 píldoras no cabe antes)
@@ -152,7 +152,7 @@ $nav-pill-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
       left: 0;
       right: 0;
       bottom: 0; // ocupa toda la pantalla
-      background: $verde-oscuro; // verde oliva oscuro, no negro
+      background: $verde-oscuro; // verde bosque oscuro, no negro
       flex-direction: column;
       align-items: center;
       justify-content: center;
