@@ -1,3 +1,4 @@
+@use '../../styles/section-header' as sh;
 // ── Variables (mismas que lugar, rsvp y hero) ──────────
 $verde-oscuro:  #243a2d;
 $verde-medio:   #6b917b;
@@ -237,3 +238,6 @@ $texto-muted:   #5a5a4a;
   .faq-question .q-text { font-size: 16px; }
   .footer-cta { padding: 36px 24px; }
 }
+
+// ── Móvil compacto (≤768px): cabecera de sección reducida ──
+@include sh.movil-compacto('.faq-page', '.faq-hero', '.faq-body');

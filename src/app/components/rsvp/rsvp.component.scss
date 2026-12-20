@@ -1,3 +1,4 @@
+@use '../../styles/section-header' as sh;
 // ── Variables (las mismas que hero y faq) ──────────────
 $verde-oscuro: #243a2d;
 $verde-medio: #6b917b;
@@ -754,3 +755,6 @@ $oro: #a3bfae;
   font-weight: 400;
   color: $texto-muted;
 }
+
+// ── Móvil compacto (≤768px): cabecera de sección reducida ──
+@include sh.movil-compacto('.rsvp-page', '.rsvp-hero', '.rsvp-body');

@@ -1,1 +1,28 @@
 /* You can add global styles to this file, and also import other style files */
+
+// ── Layout móvil compartido ────────────────────────────
+// --nav-h: alto reservado por la barra superior fija (incluye el área segura superior).
+// --cta-h: alto reservado por el botón inferior "Confirmar asistencia" (incluye safe-area-inset-bottom).
+// En escritorio valen 0, así que cualquier cálculo que las use no cambia nada.
+:root {
+  --nav-h: 0px;
+  --cta-h: 0px;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-h: calc(60px + env(safe-area-inset-top, 0px));
+    --cta-h: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+
+  // El navegador aplica 8px de margen al <body> (no hay reset global): dejaba un marco blanco
+  // a los lados y desalineaba la página respecto a la barra fija. Solo en móvil.
+  body {
+    margin: 0;
+  }
+
+  // Cualquier scrollIntoView / ancla deja el destino por debajo de la barra fija
+  html {
+    scroll-padding-top: calc(var(--nav-h) + 8px);
+  }
+}

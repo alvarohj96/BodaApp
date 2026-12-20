@@ -1,26 +1,48 @@
 <app-sobre-bienvenida />
 
-<div class="app-wrapper">
+<div class="app-wrapper" [class.sin-cta]="enRsvp()">
 
-  <nav class="navbar" [class.menu-open]="menuAbierto">
-    <a routerLink="/" class="navbar-brand" (click)="menuAbierto=false">Álvaro & Celia</a>
+  <!-- Capa para cerrar el menú móvil al pulsar fuera -->
+  <div class="menu-backdrop" [class.visible]="menuAbierto()" (click)="cerrarMenu()" aria-hidden="true"></div>
 
-    <button class="hamburger" (click)="toggleMenu()">
-      <span [class.open]="menuAbierto">☰</span>
+  <nav #nav class="navbar" [class.menu-open]="menuAbierto()" aria-label="Navegación principal">
+    <a routerLink="/" class="navbar-brand" (click)="cerrarMenu()">Álvaro & Celia</a>
+
+    <button
+      #menuBtn
+      type="button"
+      class="hamburger"
+      aria-label="Menú"
+      aria-controls="menu-principal"
+      [attr.aria-expanded]="menuAbierto()"
+      (click)="toggleMenu()"
+    >
+      <span class="ham-glyph" aria-hidden="true">☰</span>
+      <span class="ham-bars" aria-hidden="true"><i></i><i></i><i></i></span>
     </button>
 
-    <ul class="nav-links" [class.active]="menuAbierto">
-      <li><a routerLink="/horario" routerLinkActive="active" (click)="menuAbierto=false">Horario</a></li>
-      <li><a routerLink="/mapa" routerLinkActive="active" (click)="menuAbierto=false">Lugar</a></li>
-      <li><a routerLink="/alojamientos" routerLinkActive="active" (click)="menuAbierto=false">Alojamientos</a></li>
-      <li><a routerLink="/faq" routerLinkActive="active" (click)="menuAbierto=false">FAQ</a></li>
-      <li><a routerLink="/rsvp" routerLinkActive="active" (click)="menuAbierto=false">Confirmar asistencia</a></li>
-
+    <ul class="nav-links" id="menu-principal" [class.active]="menuAbierto()">
+      <!-- Solo visible en móvil (≤768px) -->
+      <li class="nav-inicio">
+        <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page"
+           [routerLinkActiveOptions]="{ exact: true }" (click)="cerrarMenu()">Inicio</a>
+      </li>
+      <li><a routerLink="/horario" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="cerrarMenu()">Horario</a></li>
+      <li><a routerLink="/mapa" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="cerrarMenu()">Lugar</a></li>
+      <li><a routerLink="/alojamientos" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="cerrarMenu()">Alojamientos</a></li>
+      <li><a routerLink="/faq" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="cerrarMenu()">FAQ</a></li>
+      <!-- En móvil se sustituye por el botón inferior persistente -->
+      <li class="nav-rsvp"><a routerLink="/rsvp" routerLinkActive="active" ariaCurrentWhenActive="page" (click)="cerrarMenu()">Confirmar asistencia</a></li>
     </ul>
   </nav>
 
-  <main>
+  <main #main tabindex="-1">
     <router-outlet></router-outlet>
   </main>
+
+  <!-- CTA móvil persistente; no se muestra en /rsvp -->
+  <div class="cta-movil" *ngIf="!enRsvp()">
+    <a routerLink="/rsvp">Confirmar asistencia</a>
+  </div>
 
 </div>

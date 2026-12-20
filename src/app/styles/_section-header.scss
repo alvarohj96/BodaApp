@@ -1,0 +1,56 @@
+// ── Cabeceras de sección compactas (móvil) ─────────────────────────────
+// Las páginas Horario, Lugar, Alojamientos, FAQ y RSVP repiten el mismo bloque
+// (eyebrow + título + subtítulo). Este mixin lo compacta en móvil sin tocar escritorio.
+//
+// Uso (al FINAL del scss del componente, para ganar a sus @media existentes):
+//   @use '../../styles/section-header' as sh;
+//   @include sh.movil-compacto('.horario-page', '.horario-hero', '.horario-body');
+
+$bp-movil: 768px;
+$sh-crema: #f0ece0;
+
+@mixin movil-compacto($pagina, $hero, $cuerpo) {
+  @media (max-width: $bp-movil) {
+    // La barra fija ya se reserva en <main> (padding-top: var(--nav-h)); la página
+    // solo ocupa lo que queda de pantalla, usando dvh cuando el navegador lo soporta
+    // (navegador interno de WhatsApp / Safari iOS con barras dinámicas).
+    #{$pagina} {
+      min-height: calc(100vh - var(--nav-h, 0px) - var(--cta-h, 0px));
+      min-height: calc(100dvh - var(--nav-h, 0px) - var(--cta-h, 0px));
+    }
+
+    // Antes: 100px (hueco de la navbar) + 72px abajo + título de hasta 52px.
+    #{$hero} {
+      padding: 20px 20px 18px;
+
+      .eyebrow {
+        margin: 0 0 6px;
+        letter-spacing: 0.28em;
+      }
+
+      h1,
+      .hero-title {
+        font-size: clamp(26px, 7.4vw, 32px);
+        line-height: 1.12;
+        margin: 0 0 6px;
+      }
+
+      .hero-sub {
+        margin: 0; // FAQ no resetea el margen por defecto del <p>
+        font-size: 11px;
+        letter-spacing: 0.16em;
+        color: rgba($sh-crema, 0.72); // algo más opaco: texto pequeño sobre verde oscuro
+      }
+    }
+
+    // El contenido útil empieza enseguida bajo la cabecera.
+    #{$cuerpo} {
+      padding-top: 24px;
+      padding-bottom: 40px;
+
+      .section-label {
+        margin-bottom: 20px;
+      }
+    }
+  }
+}

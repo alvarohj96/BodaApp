@@ -1,3 +1,4 @@
+@use '../../styles/section-header' as sh;
 $verde-oscuro:  #243a2d;
 $verde-medio:   #6b917b;
 $verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
@@ -260,3 +261,6 @@ $texto-muted:   #5a5a4a;
 @media (max-width: 600px) {
   .lugar-body { padding: 40px 16px 60px; }
 }
+
+// ── Móvil compacto (≤768px): cabecera de sección reducida ──
+@include sh.movil-compacto('.lugar-page', '.lugar-hero', '.lugar-body');

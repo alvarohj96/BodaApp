@@ -1,3 +1,4 @@
+@use '../../styles/section-header' as sh;
 $verde-oscuro: #243a2d;
 $verde-medio:  #6b917b;
 $verde-texto:  #4a6656; // verde-medio oscurecido para texto (AA sobre crema/fondo)
@@ -214,3 +215,6 @@ $texto-muted:  #5a5a4a;
   .alojamientos-body { padding: 40px 16px 60px; }
   .card-nombre { font-size: 18px; }
 }
+
+// ── Móvil compacto (≤768px): cabecera de sección reducida ──
+@include sh.movil-compacto('.alojamientos-page', '.alojamientos-hero', '.alojamientos-body');
