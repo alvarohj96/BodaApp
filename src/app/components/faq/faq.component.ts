@@ -25,7 +25,7 @@ export class FaqComponent {
     },
     {
       pregunta: '¿Puedo llevar a alguien más?',
-      respuesta: '<strong>Si es famoso, sí.</strong> Si no, mejor pregúntanos antes de aparecer con tu primo de Cuenca y su nueva novia. De todas formas, echa un ojo al formulario, porque todas las parejas invitadas ya están incluidas allí. ¡No queremos sorpresas en el seating plan!',
+      respuesta: '<strong>Si es famoso, sí.</strong> Si no, mejor pregúntanos antes de aparecer con tu primo de Cuenca y su nueva novia. ¡Si echas en falta a alguien dínoslo!',
       abierto: false
     },
     {
