@@ -9,13 +9,14 @@ import { ReactiveFormsModule, FormsModule, FormBuilder, FormGroup, Validators } 
 import { Subscription } from 'rxjs';
 import { RsvpService } from '../../services/rsvp.service';
 import { Invitado } from '../../models/wedding.models';
+import { BotonCalendarioComponent } from '../boton-calendario/boton-calendario.component';
 import { INVITADOS } from '../../data/guests.data';
 import { Sugerencia, buscarSugerencias } from '../../utils/busqueda-invitados';
 
 @Component({
   selector: 'app-rsvp',
   standalone: true,
-  imports: [CommonModule, ReactiveFormsModule, FormsModule],
+  imports: [CommonModule, ReactiveFormsModule, FormsModule, BotonCalendarioComponent],
   templateUrl: './rsvp.component.html',
   styleUrls: ['./rsvp.component.scss'],
   changeDetection: ChangeDetectionStrategy.Default

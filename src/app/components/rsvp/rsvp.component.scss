@@ -445,6 +445,15 @@ $oro: #a3bfae;
   line-height: 1.7;
 }
 
+.success-calendario {
+  margin-top: 28px;
+
+  app-boton-calendario {
+    margin-top: 14px;
+    text-align: center;
+  }
+}
+
 // ── Animaciones ────────────────────────────────────────
 @keyframes fadeUp {
   from {

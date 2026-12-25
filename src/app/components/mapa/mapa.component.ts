@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { EVENTO_BODA } from '../../data/boda-event.data';
 
 @Component({
   selector: 'app-mapa',
@@ -11,8 +12,8 @@ import { CommonModule } from '@angular/common';
 export class MapaComponent {
 
   readonly lugar = {
-    nombre:      'Real Fábrica de Cristales de La Granja',
-    direccion:   'P.º Pocillo, 1, 40100 Real Sitio de San Ildefonso, Segovia',
+    nombre:      EVENTO_BODA.lugar,
+    direccion:   EVENTO_BODA.direccion,
     descripcion: 'Un palacio del cristal del siglo XVIII. Elegimos este lugar porque nos pareció tan bonito que casi nos olvidamos de casarnos y nos quedamos de visita.',
     googleMaps:  'https://maps.google.com/?cid=2561555549949744660',
     waze:        'https://waze.com/ul?ll=40.9026628,-4.0071640&navigate=yes',

@@ -2,11 +2,12 @@ import { Component, OnInit, OnDestroy } from '@angular/core';
 import { RouterModule } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { ChangeDetectorRef } from '@angular/core';
+import { BotonCalendarioComponent } from '../boton-calendario/boton-calendario.component';
 
 @Component({
   selector: 'app-hero',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [CommonModule, RouterModule, BotonCalendarioComponent],
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.scss']
 })

@@ -241,11 +241,13 @@ $claro:  #faf8f5;
 // ── CTA ────────────────────────────────────────────────
 .hero-cta {
   display: inline-block;
-  border: 0.5px solid rgba($claro, 0.55);
-  color: $claro;
+  border: 0.5px solid $oro;
+  background: $oro;
+  color: #243a2d;
   text-decoration: none;
-  padding: 14px 40px;
-  font-size: 10px;
+  padding: 20px 48px;
+  border-radius: 30px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.28em;
   text-transform: uppercase;
@@ -253,9 +255,19 @@ $claro:  #faf8f5;
   animation: fadeUp 1s ease 0.5s both;
 
   &:hover {
-    background: rgba($oro, 0.15);
-    border-color: $oro;
+    background: #b5ccbe;
   }
+
+  &:focus-visible {
+    outline: 3px solid $claro;
+    outline-offset: 3px;
+  }
+}
+
+.hero-calendario {
+  margin-top: 16px;
+  text-align: center;
+  animation: fadeUp 1s ease 0.55s both;
 }
 
 // ── Scroll hint ────────────────────────────────────────
