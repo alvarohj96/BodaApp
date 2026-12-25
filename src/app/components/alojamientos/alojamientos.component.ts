@@ -30,7 +30,7 @@ export class AlojamientosComponent {
       distancia:   'A 5 min de la finca',
       icono:       '🏡',
       destacado:   false,
-      booking:     'https://www.booking.com',
+      booking:     'https://www.booking.com/hotel/es/hospedium-la-farm.es.html?checkin=2027-06-05&checkout=2027-06-06&group_adults=2&no_rooms=1',
     },
     {
       nombre:      'Hotel Isabel de Farnesio',
@@ -39,7 +39,7 @@ export class AlojamientosComponent {
       distancia:   'A 2 min de la finca',
       icono:       '⭐',
       destacado:   true,
-      booking:     'https://www.booking.com',
+      booking:     'https://www.booking.com/hotel/es/ar-isabel-de-farnesio.html?checkin=2027-06-05&checkout=2027-06-06&group_adults=2&no_rooms=1',
     },
     {
       nombre:      'Parador de La Granja',
@@ -48,11 +48,25 @@ export class AlojamientosComponent {
       distancia:   'A 10 min de la finca',
       icono:       '🏰',
       destacado:   false,
-      web:         'https://www.parador.es',
+      web:         'https://paradores.es/es/parador-de-la-granja',
+    },
+    {
+      nombre:      'Hotel Faisanera Golf',
+      tipo:        'Hotel',
+      direccion:   'Palazuelos de Eresma, Segovia',
+      distancia:   'A 10 min de la finca',
+      icono:       '⛳',
+      destacado:   false,
+      web:         'https://hotelfaisaneragolf.es/',
+    },
+    {
+      nombre:      'Hostal La Chata',
+      tipo:        'Hostal',
+      direccion:   'La Granja, Segovia',
+      distancia:   'A 5 min de la finca',
+      icono:       '🛏️',
+      destacado:   false,
+      booking:     'https://www.booking.com/hotel/es/hostal-la-chata.es.html?checkin=2027-06-05&checkout=2027-06-06&group_adults=2&no_rooms=1',
     },
   ];
-
-  abrirEnlace(url: string): void {
-    window.open(url, '_blank');
-  }
 }

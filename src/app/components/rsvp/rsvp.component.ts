@@ -76,6 +76,11 @@ export class RsvpComponent implements OnDestroy {
     return this.esAcompanante ? 'invitado principal' : 'acompañante';
   }
 
+  /** True si quien rellena el formulario ha marcado «No puedo ir». */
+  get rechaza(): boolean {
+    return this.form.get('asistencia')?.value === 'no';
+  }
+
   get mensajeExito(): string {
     return this.mensajesExito[this.form.get('asistencia')?.value] ?? '';
   }
@@ -224,7 +229,9 @@ export class RsvpComponent implements OnDestroy {
   enviar(): void {
     if (!this.invitadoSeleccionado || !this.grupoSeleccionado) return;
     if (this.form.invalid) { this.form.markAllAsTouched(); return; }
-    if (this.rellenarAcompanante && this.formAcompanante.invalid) {
+    // Al rechazar, la sección de la otra persona está oculta y no se envía
+    const incluirOtro = this.rellenarAcompanante && !this.rechaza;
+    if (incluirOtro && this.formAcompanante.invalid) {
       this.formAcompanante.markAllAsTouched(); return;
     }
 
@@ -237,13 +244,15 @@ export class RsvpComponent implements OnDestroy {
     // persona del grupo (opcional). Se reasigna a invitado principal / acompañante
     // para que el payload mantenga siempre la misma estructura (una fila por grupo).
     const formPrincipal = this.esAcompanante
-      ? (this.rellenarAcompanante ? this.formAcompanante : null)
+      ? (incluirOtro ? this.formAcompanante : null)
       : this.form;
     const formAcomp = this.esAcompanante
       ? this.form
-      : (this.rellenarAcompanante ? this.formAcompanante : null);
+      : (incluirOtro ? this.formAcompanante : null);
 
-    const restricciones = (f: FormGroup) => f.value.restricciones.join(', ') || 'Ninguna';
+    // Quien no asiste no envía restricciones, aunque las marcara antes
+    const restricciones = (f: FormGroup) =>
+      f.value.asistencia === 'si' ? f.value.restricciones.join(', ') || 'Ninguna' : '';
 
     const payload: Record<string, string> = {
       invitadoId: grupo.id,

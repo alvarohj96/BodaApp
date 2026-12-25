@@ -118,7 +118,7 @@
           </div>
 
           <!-- Alergias invitado principal -->
-          <div class="form-group" [formGroup]="form">
+          <div class="form-group" [formGroup]="form" *ngIf="!rechaza">
             <label class="form-label">Restricciones alimentarias</label>
             <div class="alergias-chips">
               <span *ngFor="let a of alergias" class="chip-label" [class.active]="tieneAlergia(a.id)"
@@ -128,14 +128,16 @@
 
           <!-- Mensaje invitado principal -->
           <div class="form-group" [formGroup]="form">
-            <label class="form-label">¿Algo más que debamos saber?</label>
-            <textarea class="form-textarea" formControlName="mensaje"
-              placeholder="Canción para el DJ, necesidades especiales, ¿traes niños? ...">
+            <label class="form-label" for="mensaje">
+              {{ rechaza ? '¿Quieres dejarnos un mensaje? (opcional)' : '¿Algo más que debamos saber?' }}
+            </label>
+            <textarea class="form-textarea" id="mensaje" formControlName="mensaje"
+              [placeholder]="rechaza ? 'Unas palabras para los novios...' : 'Canción para el DJ, necesidades especiales, ¿traes niños? ...'">
             </textarea>
           </div>
 
           <!-- ── Sección acompañante ─────────────────── -->
-          <ng-container *ngIf="invitadoSeleccionado.tieneAcompanante">
+          <ng-container *ngIf="invitadoSeleccionado.tieneAcompanante && !rechaza">
 
             <div class="acomp-divider">
               <div class="acomp-divider-line"></div>
@@ -201,7 +203,7 @@
               </div>
 
               <!-- Alergias acompañante -->
-              <div class="form-group" [formGroup]="formAcompanante">
+              <div class="form-group" [formGroup]="formAcompanante" *ngIf="formAcompanante.get('asistencia')?.value !== 'no'">
                 <label class="form-label">Restricciones alimentarias</label>
                 <div class="alergias-chips">
                   <span *ngFor="let a of alergias" class="chip-label" [class.active]="tieneAlergia(a.id, true)"
@@ -213,7 +215,7 @@
               <div class="form-group" [formGroup]="formAcompanante">
                 <label class="form-label">¿Algo más del {{ etiquetaOtro }}?</label>
                 <textarea class="form-textarea" formControlName="mensaje"
-                  placeholder="Necesidades especiales, alergias no listadas...">
+                  [placeholder]="formAcompanante.get('asistencia')?.value === 'no' ? 'Mensaje opcional...' : 'Necesidades especiales, alergias no listadas...'">
                 </textarea>
               </div>
 
@@ -226,7 +228,7 @@
           </div>
 
           <button type="submit" class="submit-btn" [disabled]="estado === 'enviando'">
-            <span *ngIf="estado !== 'enviando'">Confirmar asistencia</span>
+            <span *ngIf="estado !== 'enviando'">{{ rechaza ? 'Enviar: no podré asistir' : 'Confirmar asistencia' }}</span>
             <span *ngIf="estado === 'enviando'" class="sending-dots">
               Enviando
               <span class="dot">.</span><span class="dot">.</span><span class="dot">.</span>

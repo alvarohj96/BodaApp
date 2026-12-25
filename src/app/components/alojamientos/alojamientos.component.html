@@ -37,10 +37,12 @@
         </div>
 
         <div class="card-actions">
-          <button
+          <a
             *ngIf="a.booking"
             class="btn-primary"
-            (click)="abrirEnlace(a.booking!)"
+            [href]="a.booking"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -48,11 +50,13 @@
               <path d="M14 4h6m0 0v6m0-6L10 14"/>
             </svg>
             Reservar en Booking
-          </button>
-          <button
+          </a>
+          <a
             *ngIf="a.web"
             class="btn-primary"
-            (click)="abrirEnlace(a.web!)"
+            [href]="a.web"
+            target="_blank"
+            rel="noopener noreferrer"
           >
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
                  stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -60,7 +64,7 @@
               <path d="M14 4h6m0 0v6m0-6L10 14"/>
             </svg>
             Ver web oficial
-          </button>
+          </a>
         </div>
       </div>
     </div>
